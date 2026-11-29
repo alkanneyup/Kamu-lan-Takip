@@ -1,2 +1,2 @@
-# Kamu-lan-Takip
+# Kamu-ilan-Takip
 Kamu Personel İlan Takip Sistemi
